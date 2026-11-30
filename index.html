@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#120C1C">
+  <title>Cold Putts Golf Co. — Coming soon to Atlantic, Iowa</title>
+  <meta name="description" content="Cold Putts is an indoor golf simulator coming soon to Atlantic, Iowa.">
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" href="favicon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #120C1C;
+      --ink: #F0EEF4;
+      --muted: #A39EAE;
+      --silver: #C5C0CC;
+      --line: rgba(197, 192, 204, 0.28);
+      --focus: #E4E0EA;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html,
+    body {
+      margin: 0;
+      min-height: 100%;
+    }
+
+    body {
+      min-height: 100dvh;
+      font-family: Outfit, "Segoe UI", system-ui, sans-serif;
+      font-weight: 300;
+      color: var(--ink);
+      background:
+        radial-gradient(ellipse 80% 55% at 50% 18%, rgba(74, 42, 120, 0.35), transparent 62%),
+        radial-gradient(ellipse 70% 40% at 50% 100%, rgba(28, 18, 48, 0.95), transparent 70%),
+        var(--bg);
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    main {
+      min-height: 100dvh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 3.5rem 1.5rem calc(2.5rem + env(safe-area-inset-bottom));
+    }
+
+    .crest {
+      display: block;
+      width: min(82vw, 22rem);
+      height: auto;
+    }
+
+    .rule {
+      width: 3.25rem;
+      height: 1px;
+      margin: 2rem auto 1.75rem;
+      background: var(--line);
+      border: 0;
+    }
+
+    .tagline {
+      margin: 0;
+      max-width: 20rem;
+      font-size: clamp(1.05rem, 3.6vw, 1.28rem);
+      font-weight: 300;
+      line-height: 1.55;
+      color: var(--muted);
+    }
+
+    .social {
+      margin-top: 3rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.4rem 1.5rem;
+    }
+
+    .social a {
+      color: var(--ink);
+      text-decoration: none;
+      font-size: 0.78rem;
+      font-weight: 400;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      border-bottom: 1px solid transparent;
+      padding-bottom: 0.12rem;
+      transition: color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .social a:hover {
+      color: var(--silver);
+      border-bottom-color: var(--line);
+    }
+
+    .social a:focus-visible {
+      outline: 2px solid var(--focus);
+      outline-offset: 4px;
+      border-bottom-color: transparent;
+    }
+
+    @media (min-width: 640px) {
+      .tagline {
+        max-width: 26rem;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .social a {
+        transition: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1 class="logo-slot">
+      <picture>
+        <source type="image/webp" srcset="crest-600.webp">
+        <img class="crest" src="crest-600.png" width="600" height="600" alt="Cold Putts Golf Co.">
+      </picture>
+    </h1>
+    <hr class="rule" aria-hidden="true">
+    <p class="tagline">Indoor golf simulator, coming soon to Atlantic, Iowa.</p>
+    <nav class="social" aria-label="Social">
+      <!-- Facebook: no public page URL found (searched for a "Cold Putts" page).
+           When you have it, add:
+           <a href="https://www.facebook.com/PAGE" rel="noopener noreferrer">Facebook</a> -->
+      <a href="https://x.com/coldputts" rel="noopener noreferrer">X</a>
+    </nav>
+  </main>
+</body>
+</html>
